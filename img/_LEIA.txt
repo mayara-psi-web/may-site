@@ -1,0 +1,20 @@
+Fotos da landing da Mayara
+==========================
+
+JÁ MONTADO (2026-12-22). As fotos reais da Mayara estão no site:
+
+  mayara-retrato.jpg  -> hero (topo). Origem: banco-de-imagens/01-fotos-mayara/01.jpeg
+                         (Mayara com livro, fundo creme).
+  mayara-sobre.jpg    -> seção "Sobre a Mayara". Origem: 03.jpeg
+                         (espaço de atendimento online, clima infantil).
+
+As duas foram recortadas em 4:5 (1000 x 1250 px), JPEG otimizado (~120 KB cada).
+Recorte feito com sharp (fit cover, centro). As originais ficam no banco de
+imagens; aqui ficam só as versões do site.
+
+Para trocar por outra foto:
+1. Substitua o arquivo (mesmo nome) por um retrato 4:5, luz natural, fundo
+   neutro, foto real da Mayara (nada de banco de imagem nem IA — regra da marca).
+2. Ou recorte a partir do banco com o script scratchpad/recortar.mjs (sharp).
+
+No index.html os <img> já estão ativos (hero loading="eager", Sobre lazy).

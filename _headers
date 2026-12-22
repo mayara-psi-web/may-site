@@ -1,0 +1,12 @@
+# Cabeçalhos de segurança da Netlify (valem para todo o site)
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), camera=(), microphone=()
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'
+
+# CSP: o site não usa mais CDNs. CSS, fontes (woff2), JS e imagens são servidos do
+# próprio domínio, por isso a política acima é estrita (sem 'unsafe-inline').
+# Se um dia entrar algo externo (um mapa, um player, um script de analytics),
+# liberar só a origem necessária na diretiva certa.

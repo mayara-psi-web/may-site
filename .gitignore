@@ -1,0 +1,8 @@
+# Dependências e temporários — não vão para o repositório
+node_modules/
+build/node_modules/
+package-lock.json
+*.zip
+.DS_Store
+Thumbs.db
+.netlify/

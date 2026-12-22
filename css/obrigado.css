@@ -1,0 +1,24 @@
+:root {
+  --surface: #fdf9f2;
+  --primary: #4f6343;
+  --on-surface-variant: #444840;
+  --outline: #c4c8bd;
+  --on-primary: #ffffff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface);
+  color: #1c1c18;
+  font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  padding: 24px;
+}
+.card { max-width: 520px; text-align: center; display: flex; flex-direction: column; gap: 20px; align-items: center; }
+h1 { font-family: "Fraunces", Georgia, serif; font-weight: 600; color: var(--primary); font-size: 32px; line-height: 40px; margin: 0; }
+p { font-size: 18px; line-height: 28px; color: var(--on-surface-variant); margin: 0; }
+a.botao { display: inline-flex; align-items: center; justify-content: center; background: var(--primary); color: var(--on-primary); text-decoration: none; padding: 14px 28px; border-radius: 12px; font-weight: 600; }
+a.voltar { color: var(--primary); text-decoration: underline; font-weight: 600; }

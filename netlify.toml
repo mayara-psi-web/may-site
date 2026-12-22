@@ -1,0 +1,9 @@
+# Deploy da landing da Mayara na Netlify.
+# Site estático, sem build. A pasta publicada é a própria pasta do site.
+
+[build]
+  publish = "."
+  command = ""
+
+# O formulário usa Netlify Forms (ver index.html e LEIA-ME.md).
+# O _headers (nesta pasta) define os cabeçalhos de segurança.
