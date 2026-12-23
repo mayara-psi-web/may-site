@@ -1,0 +1,99 @@
+{
+  "hero": {
+    "selo": "Atendimento 100% online",
+    "titulo": "Aprender é crescer no próprio tempo",
+    "apoio": "Atendimento psicopedagógico online para crianças, adolescentes, adultos e famílias em todo o Brasil. Um espaço de escuta técnica, acolhimento e clareza para compreender como cada pessoa aprende.",
+    "foto": "img/mayara-retrato.jpg"
+  },
+  "paraQuem": {
+    "titulo": "Para quem é",
+    "itens": [
+      {
+        "titulo": "Crianças e adolescentes",
+        "subtitulo": "Acompanhamento escolar e cognitivo",
+        "texto": "Quando o esforço nos estudos não se reflete nas tarefas, há desmotivação, dificuldade de leitura, escrita ou organização da rotina."
+      },
+      {
+        "titulo": "Adultos",
+        "subtitulo": "Vida acadêmica e profissional",
+        "texto": "Quando a sobrecarga, a procrastinação ou a dificuldade de concentração atrapalham a faculdade, concursos ou novos projetos."
+      },
+      {
+        "titulo": "Famílias",
+        "subtitulo": "Orientação e parceria",
+        "texto": "Quando pais e cuidadores buscam compreender as necessidades do filho para apoiar sem desgaste nas lições de casa."
+      }
+    ]
+  },
+  "comoFunciona": {
+    "titulo": "Como funciona",
+    "itens": [
+      {
+        "numero": "01",
+        "titulo": "Conversa inicial",
+        "texto": "Escuta acolhedora para entender a história, as queixas principais e o momento atual de quem busca atendimento."
+      },
+      {
+        "numero": "02",
+        "titulo": "Avaliação psicopedagógica",
+        "texto": "Investigação técnica das habilidades cognitivas, leitura, escrita, atenção e estratégias de aprendizagem."
+      },
+      {
+        "numero": "03",
+        "titulo": "Plano individual",
+        "texto": "Devolutiva clara com objetivos personalizados, respeitando o ritmo, a idade e as potencialidades de cada pessoa."
+      },
+      {
+        "numero": "04",
+        "titulo": "Sessões de 50 minutos",
+        "texto": "Encontros regulares por videochamada (Google Meet, Zoom ou WhatsApp), com atividades práticas e acompanhamento contínuo."
+      }
+    ]
+  },
+  "sobre": {
+    "titulo": "Formação sólida e escuta atenta",
+    "apoio": "Acredito em uma psicopedagogia que une rigor técnico e olhar humano, ajudando cada pessoa a descobrir caminhos possíveis para aprender com mais autonomia.",
+    "foto": "img/mayara-sobre.jpg",
+    "credenciais": [
+      "Licenciada em Pedagogia",
+      "Especializações em Psicopedagogia Institucional e Clínica, Educação Especial Inclusiva, TEA e Neurociências na Educação",
+      "MBA em Gestão de Projetos",
+      "graduanda em Fonoaudiologia",
+      "Artigo publicado em congresso nacional sobre Transtornos do Neurodesenvolvimento"
+    ]
+  },
+  "perguntas": {
+    "titulo": "Perguntas frequentes",
+    "itens": [
+      {
+        "pergunta": "O atendimento é online mesmo?",
+        "resposta": "Sim. Todo o processo — desde a conversa inicial até a avaliação e as sessões de acompanhamento — acontece por videochamada (Google Meet, Zoom ou WhatsApp), permitindo atender pessoas em qualquer cidade do Brasil."
+      },
+      {
+        "pergunta": "Como sei se preciso de psicopedagogia?",
+        "resposta": "Quando há dificuldades persistentes para ler, escrever, se concentrar, organizar os estudos ou quando aprender se torna fonte de cansaço e frustração. Na conversa inicial, avaliamos juntos se este é o melhor caminho."
+      },
+      {
+        "pergunta": "Atende adultos?",
+        "resposta": "Sim. Muitos adultos procuram a psicopedagogia para melhorar a organização, a leitura acadêmica, a gestão do tempo nos estudos ou compreender seu próprio funcionamento cognitivo."
+      },
+      {
+        "pergunta": "Quanto tempo dura cada sessão?",
+        "resposta": "Cada sessão tem duração de 50 minutos, com frequência definida de acordo com a necessidade de cada caso."
+      },
+      {
+        "pergunta": "Precisa de laudo?",
+        "resposta": "Não é necessário ter laudo médico ou diagnóstico prévio para iniciar a avaliação ou o acompanhamento psicopedagógico."
+      }
+    ]
+  },
+  "contato": {
+    "titulo": "Vamos conversar sobre o seu momento?",
+    "apoio": "Entre em contato pelo WhatsApp ou envie uma mensagem pelo formulário ao lado para agendar uma conversa inicial."
+  },
+  "whatsapp": "5521974820081",
+  "instagram": "mayara_psicopedagoga.rj",
+  "rodape": {
+    "aviso": "Conteúdo meramente informativo. As informações desta página não substituem uma avaliação psicopedagógica individualizada."
+  }
+}

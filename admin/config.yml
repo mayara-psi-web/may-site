@@ -1,0 +1,128 @@
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    update: "Painel: atualiza {{collection}}"
+    uploadMedia: "Painel: envia imagem {{path}}"
+
+# Login por e-mail via Netlify Identity (sem conta no GitHub).
+# Ative no painel da Netlify: Identity + Git Gateway, e convide a Mayara por e-mail.
+
+site_url: https://mayarapsicopedagoga.com.br
+display_url: https://mayarapsicopedagoga.com.br
+
+# Imagens enviadas pelo painel ficam nesta pasta.
+media_folder: img/uploads
+public_folder: /img/uploads
+media_libraries:
+  default:
+    config:
+      max_file_size: 2000000   # 2 MB por imagem
+      transformations:
+        raster_image:
+          format: webp
+          quality: 82
+          width: 1600
+          height: 1600
+
+collections:
+  - name: conteudo
+    label: Conteúdo do site
+    files:
+      - name: site
+        label: Textos e imagens do site
+        file: content/site.json
+        format: json
+        description: "Tudo o que aparece no site. Campo vazio volta ao texto padrão do código."
+        fields:
+          - name: hero
+            label: Topo (primeira dobra)
+            widget: object
+            collapsed: true
+            fields:
+              - { name: selo, label: "Selo (ex.: Atendimento 100% online)", widget: string, required: false }
+              - { name: titulo, label: "Título principal", widget: string, required: false }
+              - { name: apoio, label: "Texto de apoio", widget: text, required: false }
+              - { name: foto, label: "Foto do topo (retrato 4x5)", widget: image, required: false }
+
+          - name: paraQuem
+            label: Para quem é
+            widget: object
+            collapsed: true
+            fields:
+              - { name: titulo, label: "Título da seção", widget: string, required: false }
+              - name: itens
+                label: Grupos
+                label_singular: Grupo
+                widget: list
+                allow_add: false
+                allow_remove: false
+                allow_reorder: false
+                summary: "{{fields.titulo}}"
+                fields:
+                  - { name: titulo, label: "Título", widget: string }
+                  - { name: subtitulo, label: "Subtítulo", widget: string }
+                  - { name: texto, label: "Texto", widget: text }
+
+          - name: comoFunciona
+            label: Como funciona
+            widget: object
+            collapsed: true
+            fields:
+              - { name: titulo, label: "Título da seção", widget: string, required: false }
+              - name: itens
+                label: Passos
+                label_singular: Passo
+                widget: list
+                allow_add: false
+                allow_remove: false
+                allow_reorder: false
+                summary: "{{fields.numero}} · {{fields.titulo}}"
+                fields:
+                  - { name: numero, label: "Número", widget: string }
+                  - { name: titulo, label: "Título", widget: string }
+                  - { name: texto, label: "Texto", widget: text }
+
+          - name: sobre
+            label: Sobre a Mayara
+            widget: object
+            collapsed: true
+            fields:
+              - { name: titulo, label: "Título", widget: string, required: false }
+              - { name: apoio, label: "Parágrafo de apresentação", widget: text, required: false }
+              - { name: foto, label: "Foto do Sobre (retrato 4x5)", widget: image, required: false }
+              - { name: credenciais, label: "Formação e credenciais (uma por linha)", widget: list, required: false }
+
+          - name: perguntas
+            label: Perguntas frequentes
+            widget: object
+            collapsed: true
+            fields:
+              - { name: titulo, label: "Título da seção", widget: string, required: false }
+              - name: itens
+                label: Perguntas
+                label_singular: Pergunta
+                widget: list
+                summary: "{{fields.pergunta}}"
+                hint: "A primeira já aparece aberta no site"
+                fields:
+                  - { name: pergunta, label: "Pergunta", widget: string }
+                  - { name: resposta, label: "Resposta", widget: text }
+
+          - name: contato
+            label: Contato (chamada final)
+            widget: object
+            collapsed: true
+            fields:
+              - { name: titulo, label: "Título", widget: string, required: false }
+              - { name: apoio, label: "Texto de apoio", widget: text, required: false }
+
+          - { name: whatsapp, label: "WhatsApp (com 55 e DDD, só números)", widget: string, required: false, hint: "Ex.: 5521974820081. Vale para todos os botões de WhatsApp", pattern: ['^$|^\d{12,13}$', "Use só números, com 55 e DDD"] }
+          - { name: instagram, label: "Instagram (@ ou link)", widget: string, required: false, hint: "Ex.: mayara_psicopedagoga.rj" }
+
+          - name: rodape
+            label: Rodapé
+            widget: object
+            collapsed: true
+            fields:
+              - { name: aviso, label: "Aviso informativo", widget: text, required: false }
