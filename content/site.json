@@ -3,7 +3,7 @@
     "selo": "Atendimento 100% online",
     "titulo": "Aprender é crescer no próprio tempo",
     "apoio": "Atendimento psicopedagógico online para crianças, adolescentes, adultos e famílias em todo o Brasil. Um espaço de escuta técnica, acolhimento e clareza para compreender como cada pessoa aprende.",
-    "foto": "img/mayara-retrato.jpg"
+    "foto": "/img/uploads/02.jpeg"
   },
   "paraQuem": {
     "titulo": "Para quem é",
@@ -53,7 +53,7 @@
   "sobre": {
     "titulo": "Formação sólida e escuta atenta",
     "apoio": "Acredito em uma psicopedagogia que une rigor técnico e olhar humano, ajudando cada pessoa a descobrir caminhos possíveis para aprender com mais autonomia.",
-    "foto": "img/mayara-sobre.jpg",
+    "foto": "/img/uploads/05.jpeg",
     "credenciais": [
       "Licenciada em Pedagogia",
       "Especializações em Psicopedagogia Institucional e Clínica, Educação Especial Inclusiva, TEA e Neurociências na Educação",
