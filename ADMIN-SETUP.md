@@ -1,8 +1,9 @@
 # Painel de edição (/admin) — ativação na Netlify
 
 O site tem um painel em **`/admin`** onde a Mayara edita textos e imagens sem mexer no código.
-É o mesmo motor do painel do site do estúdio (**Sveltia CMS**, compatível com Decap/Netlify CMS),
-mas o login aqui é **por e-mail** (Netlify Identity), não pelo GitHub.
+Usa o **Decap CMS** (sucessor do Netlify CMS), com login **por e-mail** (Netlify Identity + Git
+Gateway) — sem precisar de conta no GitHub. (O site do estúdio usa o Sveltia CMS com login por
+GitHub; o Sveltia descontinuou o Git Gateway, por isso aqui o motor é o Decap.)
 
 Como funciona: a Mayara edita no `/admin` → o painel grava no arquivo `content/site.json` do
 repositório (via **Git Gateway**) → a Netlify refaz o deploy sozinha → o site mostra o novo conteúdo.
