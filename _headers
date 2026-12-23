@@ -6,6 +6,9 @@
   Permissions-Policy: geolocation=(), camera=(), microphone=()
   Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'
 
+# Painel /admin: testado de ponta a ponta em 23/12 — login por e-mail, edição e
+# publicação funcionando. Foi preciso liberar blob: no connect-src (o Decap lê a
+# imagem como blob ao salvar) além de unsafe-inline/eval e unpkg/identity.
 # CSP: o site não usa mais CDNs. CSS, fontes (woff2), JS e imagens são servidos do
 # próprio domínio, por isso a política acima é estrita (sem 'unsafe-inline').
 # Se um dia entrar algo externo (um mapa, um player, um script de analytics),

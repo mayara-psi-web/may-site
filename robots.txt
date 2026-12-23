@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /obrigado.html
+
+Sitemap: https://mayarapsicopedagoga.com.br/sitemap.xml
